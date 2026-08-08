@@ -1,5 +1,4 @@
 class Equipo:
-    """Representa un equipo del inventario, con su disponibilidad y su historial de préstamos."""
 
     def __init__(self, nombre):
         self.nombre = nombre

@@ -2,11 +2,7 @@ from datetime import date
 
 
 class Prestamo:
-    """
-    Representa un registro puntual de préstamo: (usuario, fecha).
-    Equivale a la tupla inmutable que pide la guía: una vez creado,
-    no expone forma de modificar sus datos (solo lectura vía propiedades).
-    """
+    
 
     def __init__(self, usuario, fecha=None):
         self.__usuario = usuario

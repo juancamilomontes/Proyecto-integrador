@@ -4,12 +4,7 @@ from prestamo import Prestamo
 
 
 class SistemaPrestamos:
-    """
-    Clase gestora del sistema. Usa un diccionario para el inventario
-    (nombre_equipo -> Equipo), y cada Equipo guarda internamente su
-    historial de préstamos en una lista.
-    """
-
+    
     def __init__(self):
         self.equipos = {}  # nombre_equipo -> Equipo
 
